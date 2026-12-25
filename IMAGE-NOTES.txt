@@ -1,0 +1,69 @@
+SOFA GHAR — SHOWCASE V4 IMAGE SOURCES
+
+These images demonstrate the website. They are not SOFA GHAR inventory,
+completed projects, actual premises or exact fabric samples.
+The visible image-credits.html page contains source and licence links.
+
+ORIGINAL STOCK PHOTOGRAPHS — assets/images/stock/
+2-seater.webp — Martin Péchy / Pexels, Pexels License
+https://www.pexels.com/photo/2-seat-orange-leather-sofa-beside-wall-1866149/
+
+3-seater.webp — Lisa Anna / Pexels, Pexels License
+https://www.pexels.com/photo/gray-sofa-in-living-room-19857224/
+
+l-shape.webp — Pixabay / Pexels, Pexels License
+https://www.pexels.com/photo/black-fabric-sectional-sofa-near-glass-window-276583/
+
+u-shape.webp — Curtis Adams / Pexels, Pexels License
+https://www.pexels.com/photo/living-room-with-white-sectional-sofa-6510974/
+
+sofa-cum-bed.webp — Reta Inuit / Wikimedia Commons, CC0
+https://commons.wikimedia.org/wiki/File:Canap%C3%A9.jpg
+This reference is a sofa photograph; it does not verify a working bed mechanism.
+
+recliner.webp — Laura Stoinski / Wikimedia Commons, CC0
+https://commons.wikimedia.org/wiki/File:Recliner.jpg
+
+Licences:
+https://www.pexels.com/license/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+HOMEPAGE HERO
+assets/images/teal-sofa-interior.webp and teal-sofa-interior-900.webp now contain
+responsive crops of the white sectional living-room Pexels photograph above.
+The earlier filename is retained to preserve existing page references.
+
+INTERACTIVE VIEWS — assets/images/views/
+Six styles each have front, angle and side WebP files: 18 images total.
+These are generated neutral sample visualisations inspired by the reference
+photographs. The different views were generated; they are not photographs
+of the same physical object from three camera positions.
+Transparent cutouts use SVG shading for the five interactive colour choices.
+Colour is illustrative; fabric and base choices only update the enquiry.
+The sofa-cum-bed preview shows a sofa configuration, not a verified unfolding
+animation or mechanism. Confirm the final design directly with the business.
+
+OTHER CONCEPT IMAGES
+The earlier six concept WebP files directly inside assets/images/ are retained
+for information-page design illustrations. They were generated for this demo.
+Fonts are local with their Open Font Licences in assets/fonts.
+Brand logo and icons are included in assets/brand.
+
+For the final business website, replace sample views with consistent photos
+of the actual products, update alt text, and adjust image-credit notices.
+
+PREMIUM V3 HERO
+assets/images/premium-hero.webp and premium-hero-900.webp reuse the generated
+teal sofa interior from the original SOFA GHAR demo. They are generated design
+inspiration, not a stock photograph or completed work. The full-width white
+sectional scene uses the credited Curtis Adams / Pexels reference.
+
+SHOWCASE V4
+The white sectional homepage hero uses the credited Curtis Adams / Pexels
+reference. Teal interiors in the signature/About sections remain generated
+concept images. Homepage product thumbnails use the same generated,
+colour-shaded front view as the selected product page.
+Krona One and Jost font files were obtained from the Google Fonts source
+repository; their Open Font Licences are included in assets/fonts.
+The inspiration website supplied layout direction only; its furniture
+photographs and business identity are not part of this website.

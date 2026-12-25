@@ -1,0 +1,40 @@
+SOFA GHAR — SHOWCASE V4 VALIDATION RECORD
+
+BROWSER CHECKS
+- Desktop homepage in Chrome at 1363px: light-blue theme, self-hosted Krona
+  heading font, large image hero and category navigation rendered correctly.
+- No desktop horizontal page overflow in the checked viewport.
+- Homepage collection filters: Sofa sets -> 4, Recliners -> 1,
+  Sofa-cum-Bed -> 1, All designs -> 6.
+- Homepage WhatsApp draft includes the entered name, service, city/PIN code
+  and requirement. Desktop repair and mobile custom-design examples checked.
+- 390px homepage and 360px product layout checked without page overflow.
+- Mobile navigation opens, Escape closes, and no standalone Bed link appears.
+- Gallery previews use the same local model render as the product pages.
+- All five product colours update the actual SVG preview shading.
+- Angled view, zoom to 150%, Reset and Escape close checked.
+- L-Shape / Cotton / Emerald Green / Metal quotation URL checked.
+- Floating WhatsApp link hides while the enquiry or product quote is visible.
+- No site-origin JavaScript errors in the captured logs.
+- Local preview navigation briefly timed out after testing; a subsequent
+  page-state check confirmed the homepage had loaded correctly.
+- No WhatsApp message was sent; quotation URLs were inspected only.
+
+STATIC CHECKS
+- Eighteen HTML pages checked: one H1 each, titles, descriptions on ordinary
+  pages, local links/fragments, image references, fonts, JSON-LD and icons.
+- All 18 dynamic product views exist.
+- No standalone Bed category, bed route or reference-business details in HTML.
+- Gallery, product and enquiry JavaScript syntax checks passed.
+- Optional SEO setup tested on an isolated copy: 16 indexable sitemap URLs,
+  proper canonical/structured-data URLs and repeat-run handling.
+- No invented live domain, placeholder canonical or example sitemap shipped.
+- ZIP integrity checked; index.html is at root and internal QA is excluded.
+
+SCOPE
+Responsive checks are browser viewport frames, not physical devices.
+Touch pinch is implemented but not tested on a physical touch device.
+Images remain sample visualisations or reusable stock references.
+Final canonical/social/sitemap URLs need the actual published website URL.
+No claim is made about measured rankings, AI citations or lead results.
+The ZIP has not been published.

@@ -1,0 +1,53 @@
+SOFA GHAR — SEO AND AI SEARCH HANDOVER
+
+IMPLEMENTED
+- Unique titles and descriptions, one H1 per page, readable HTML content.
+- Six separate design URLs with correct default images and useful planning
+  notes; existing generic product URL retained with noindex,follow.
+- Service-area directory with local enquiry information and an all-India
+  enquiry section. No fabricated branches or repetitive city doorway pages.
+- Business name/address/phone match the supplied details across the pages.
+- LocalBusiness, Service, WebPage, BreadcrumbList, Product and FAQPage data
+  describe visible content. No invented ratings, reviews, hours or offers.
+- Accessible native FAQ disclosures, keyboard controls, local assets and
+  responsive layouts. No crawler-specific hidden text or keyword lists.
+- Representative stock and generated images identified as sample content.
+
+FINAL URL SETUP
+The GitHub username/repository/live domain was not supplied. Therefore no
+invented canonical domain or placeholder sitemap is shipped.
+After the actual live URL is known, from this extracted site folder run:
+  node tools/configure-seo.mjs YOUR-ACTUAL-WEBSITE-URL
+Use the full https:// URL and the repository path, if any.
+The tool updates canonical URLs, Open Graph URLs and JSON-LD URL references;
+it writes sitemap.xml and the matching sitemap line in robots.txt.
+Then upload the changed files. Node is required only for this optional step,
+not to run the website. Alternatively, send the exact live URL to the editor.
+
+AFTER PUBLICATION
+1. Check the published site on mobile, phone links and WhatsApp drafts.
+2. Verify the exact site in Google Search Console; submit the generated
+   sitemap and inspect the homepage and important service/design pages.
+3. Check the current Search Console controls for inclusion in Search's
+   generative AI features. Eligibility and indexing do not ensure selection.
+4. Verify in Bing Webmaster Tools if Bing/Copilot visibility is a goal.
+5. Keep the actual Business Profile website link and supplied NAP details
+   consistent. Do not create profiles at addresses where no business exists.
+6. Add real product/work photographs, supported case details, accurate
+   logistics and authentic customer feedback when available.
+7. Track actual enquiries and search performance before expanding content.
+
+AI / GAI / LLM SCOPE
+The site uses clear business facts, helpful answers, crawlable content and
+structured data. These support readable information; no special schema,
+llms.txt file or geographic phrase guarantees AI citations or rankings.
+The website does not block normal crawlers. Specific AI services still use
+their own discovery, retrieval and selection rules.
+FAQ or Product markup alone does not ensure eligibility for rich results.
+This is a sample website, not proof of ranking or lead-generation results.
+No live Search Console, Bing or analytics account was accessed or configured.
+
+OFFICIAL REFERENCES CHECKED — 24 DECEMBER 2026
+https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+https://developers.google.com/search/docs/essentials/spam-policies
+https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a
